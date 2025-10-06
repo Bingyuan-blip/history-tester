@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深度歷史價值觀測評 - 30題專業版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="paper-container">
+        <header class="header">
+            <h1>深度歷史價值觀測評</h1>
+            <div class="subtitle">30題專業版 - 探索您的歷史思維模式</div>
+        </header>
+
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-info">
+                <div class="progress-text" id="progress-text">已完成 0% (0/30)</div>
+                <div class="question-counter" id="question-counter">第 1 題 / 共 30 題</div>
+            </div>
+        </div>
+
+        <div class="questions-container" id="questions-container">
+            <!-- 问题页面将通过JavaScript动态生成 -->
+        </div>
+
+        <div class="navigation">
+            <button type="button" class="nav-button" id="prev-btn" disabled>← 上一題</button>
+            <div class="page-indicator" id="page-indicator">1/30</div>
+            <button type="button" class="nav-button" id="next-btn">下一題 →</button>
+        </div>
+
+        <div class="submit-section" id="submit-section">
+            <button type="button" class="submit-button" id="submit-btn">提交問卷，生成深度分析報告</button>
+            <p class="submit-note">您已完成所有問題，點擊提交生成詳細的8維度分析報告</p>
+        </div>
+    </div>
+
+    <!-- 结果页面 -->
+    <div class="result-container" id="result-container">
+        <div class="result-paper">
+            <header class="result-header">
+                <h1>歷史價值觀深度分析報告</h1>
+                <p>基於30題專業測評的個人化解讀</p>
+            </header>
+
+            <div class="result-score">
+                <div class="score-circle">
+                    <span class="score-value" id="total-score">0</span>
+                    <span class="score-label">綜合得分</span>
+                </div>
+            </div>
+
+            <div class="analysis-section">
+                <h2>📊 8維度分析</h2>
+                <div class="dimensions-grid" id="dimensions-grid">
+                    <!-- 维度分析将通过JavaScript动态生成 -->
+                </div>
+            </div>
+
+            <div class="analysis-section">
+                <h2>💡 個人化解讀</h2>
+                <div class="insights-content" id="insights-content">
+                    <!-- 个性化解读将通过JavaScript动态生成 -->
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="action-button" onclick="printReport()">🖨️ 打印報告</button>
+                <button class="action-button secondary" onclick="newQuestionnaire()">📝 重新測評</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
